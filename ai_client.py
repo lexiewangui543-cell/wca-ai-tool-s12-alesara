@@ -1,7 +1,6 @@
 
 
 # STUDY BUDDY - AI STUDY ASSISTANT
-# Member 2: AI Integration and JSON Validation
 # File: ai_client.py
 
 import os
