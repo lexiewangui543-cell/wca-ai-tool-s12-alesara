@@ -14,7 +14,7 @@ Navigate to the project directory:
 cd wca-ai-tool-s12-alesara
  Create a Virtual Environment
 python -m venv venv
-Activate it on Windows:
+Activate it:
 .\venv\Scripts\Activate.ps1
  Install Dependencies
 pip install -r requirements.txt
