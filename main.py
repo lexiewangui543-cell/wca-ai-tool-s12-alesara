@@ -1,7 +1,6 @@
 
 # STUDY BUDDY - AI STUDY ASSISTANT
 # Main Application File
-# Member 1: Application Entry Point and Menu
 
 import json
 
